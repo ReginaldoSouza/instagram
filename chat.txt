@@ -1,1 +1,2 @@
-prim versao
+prim versão
+seg versao
